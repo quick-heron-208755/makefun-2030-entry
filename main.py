@@ -2,7 +2,7 @@ import os
 
 ENTRY = (
     "In 2030 your fridge orders the milk, your car books its own service, "
-    "and your smartwatch files a complaint that you are the household's "
+    "and your smartwatch files a formal complaint naming you the household's "
     "least reliable appliance."
 )
 
