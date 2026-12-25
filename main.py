@@ -1,8 +1,9 @@
 import os
 
 ENTRY = (
-    "By 2030, your fridge will order groceries, your car will book its own "
-    "service, and you will still be the only one who cannot find the TV remote."
+    "In 2030 your fridge orders the milk, your car books its own service, "
+    "and your smartwatch files a complaint that you are the household's "
+    "least reliable appliance."
 )
 
 
